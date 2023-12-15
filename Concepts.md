@@ -1,2 +1,15 @@
 # Concepts
 This will include concept descriptions and explanations for me to better understand the material
+
+## React.js vs. Next.js
+React can be thought of as the **foundation**, while Next.js is an **additional layer** that provides more structure and tools.
+
+### React.js
+> JavaScript library for building user-interfaces, particularly **single-page applications** (SPA).
+- Will be used to build UI Components, manage state, and handle events
+
+### Next.js
+> A React framework that provides a standard way to build React applications and comes with a set of pre-configurations.
+- **Server Side Rendering** (SSR) improves performance and SEO of web pages
+- **File-Based Routing** where routes are defined by file names in a directory
+- Automatic code splitting, static site generation, CSS and SaSS support.
