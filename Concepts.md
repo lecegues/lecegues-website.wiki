@@ -28,3 +28,23 @@ React can be thought of as the **foundation**, while Next.js is an **additional 
 ## ESLint
 > Static Code analysis tool to help catch errors and potential bugs before they happen.
 - Enforces consistent coding standards, best practices, and helps catch problematic code.
+
+## MongoDB
+> A **NoSQL** database system, specifically known as a **document-oriented** database
+- Rich querying language for sorting, filters, indexing
+- Designed for large data sets
+
+### NoSQL
+> No relationships. Uses various data models: document-oriented, key-value, column-family, graph-based. Scales horizontally and vertically (e.g. rows & columns), where as SQL only scales vertically. Items in the database don't need to have the same structure.
+
+### Document-Oriented
+> Data is organized into **collections**. Each document is a self-contained unit of data, represented as a **JSON** like object (BSON)
+- Each document within a collection to have its own structure; documents in the same collection can have different fields and data types.
+- Each document has a unique ID
+- Can also nest documents within documents
+
+### Mongoose
+> Object Data Modelling library for MongoDB used to simplify interactions with MongoDB from Node.js applications.
+- Can define a **schema** for data (structure of documents); fields, data types, validation rules, default values, etc.
+- Can create a **model** based on the schema to interact with the MongoDB collection.
+- Can query and perform CRUD
