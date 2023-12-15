@@ -9,7 +9,7 @@ This page outlines the technologies and tools used in the MyPortfolio project, i
 - **Next.js**: A React framework for server-side rendering and generating static websites.
 - **Axios/Fetch/AJAX**: Tools for making HTTP requests to communicate with backend services.
 - **Bootstrap**: A CSS framework for designing responsive and mobile-first websites.
-- **Webpack and Babel**: Tools for bundling JavaScript files and transpiling ES6 code to browser-compatible JavaScript.
+- **Webpack and Babel**: Tools for bundling JavaScript files and transpiling ES6 code to browser-compatible JavaScript (comes with Next.js)
 - **JQuery**: A JavaScript library for DOM manipulation and event handling.
 
 ## Backend
