@@ -24,3 +24,7 @@ React can be thought of as the **foundation**, while Next.js is an **additional 
 > Static Module Bundler for JavaScript apps. Builds a dependency graph which **maps** every needed module and generates 1+ bundles.
 - Bundles files into smaller, optimized chunks, reducing load time and improving performance
 - **Bundling**: takes various assets and combines into fewer files to optimize for web delivery; can include removing whitespace, comments, etc.
+
+## ESLint
+> Static Code analysis tool to help catch errors and potential bugs before they happen.
+- Enforces consistent coding standards, best practices, and helps catch problematic code.
