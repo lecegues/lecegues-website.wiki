@@ -21,3 +21,6 @@ React can be thought of as the **foundation**, while Next.js is an **additional 
 - Ensures that our JavaScript code can be run in **any** browser, regardless of its native support for newer JS features.
 
 ### Webpack
+> Static Module Bundler for JavaScript apps. Builds a dependency graph which **maps** every needed module and generates 1+ bundles.
+- Bundles files into smaller, optimized chunks, reducing load time and improving performance
+- **Bundling**: takes various assets and combines into fewer files to optimize for web delivery; can include removing whitespace, comments, etc.
