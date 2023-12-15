@@ -13,3 +13,11 @@ React can be thought of as the **foundation**, while Next.js is an **additional 
 - **Server Side Rendering** (SSR) improves performance and SEO of web pages
 - **File-Based Routing** where routes are defined by file names in a directory
 - Automatic code splitting, static site generation, CSS and SaSS support.
+
+## Babel & Webpack
+
+### Babel
+> JavaScript compiler that transforms modern JavaScript & JSX into backwards compatible code for older browsers (e.g. **transpiling**)
+- Ensures that our JavaScript code can be run in **any** browser, regardless of its native support for newer JS features.
+
+### Webpack
