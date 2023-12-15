@@ -32,10 +32,15 @@ This page outlines the technologies and tools used in the MyPortfolio project, i
 
 ## Node Libraries
 
-- **express**: Framework for building web applications on top of Node.js.
-- **mongoose**: Library for connecting to and interacting with MongoDB.
-- **graphql**: Implementation of GraphQL for JavaScript.
-- **axios**: HTTP client for making requests to external services.
-- (Additional libraries as installed via `npm install`)
+### Backend
+- **express**: handle web server functionality and API endpoints
+- **mongoose**: interact with MongoDB, including schema definition and data management
+- **graphql**: create and execute flexible and efficient API queries
+
+### Frontend
+- **axios**: make HTTP requests to external services and APIs
+
+### Root
+- **concurrently**: to run both servers at once
 
 This page will be updated as more tools or libraries are added to the project.
