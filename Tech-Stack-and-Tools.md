@@ -41,6 +41,7 @@ This page outlines the technologies and tools used in the MyPortfolio project, i
 ### Frontend
 - **axios**: make HTTP requests to external services and APIs
 - **eslint**: to follow clean code practices in frontend; using next.js style guide
+- **react-type-animation**: to easier create a typing animation
 
 ### Root
 - **concurrently**: to run both servers at once
