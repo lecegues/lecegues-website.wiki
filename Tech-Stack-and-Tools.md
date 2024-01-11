@@ -44,6 +44,7 @@ This page outlines the technologies and tools used in the MyPortfolio project, i
 - **prettier**: to format code to be more readable and consistent
 - **react-type-animation**: to easier create a typing animation
 - **heroicons/react**: for use of license-free icons
+- **resend**: to send emails
 
 ### Root
 - **concurrently**: to run both servers at once
