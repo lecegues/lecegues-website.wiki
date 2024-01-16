@@ -1,6 +1,10 @@
 # Quality Assurance
 > Code practices to ensure Clean Code
 
+## Code Documentation
+> Use consistent documentation for code.
+- Functions should be documented with Purpose, Pre-Conditions, Post-Conditions
+
 ## Functions
 > Use consistent function types to prioritize readability. Arrow functions will be used almost everywhere
 
