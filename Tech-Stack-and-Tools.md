@@ -39,6 +39,7 @@ This page outlines the technologies and tools used in the MyPortfolio project, i
 - **eslint**: to follow clean code practices in backend; using airbnb style guide
 - **nodemailer**: to send emails
 - **dotenv**: to keep sensitive credentials private using .env files
+- **cors**: to facilitate interaction between frontend and backend
 
 ### Frontend
 - **axios**: make HTTP requests to external services and APIs
