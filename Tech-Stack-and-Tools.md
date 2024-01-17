@@ -37,6 +37,7 @@ This page outlines the technologies and tools used in the MyPortfolio project, i
 - **mongoose**: interact with MongoDB, including schema definition and data management
 - **graphql**: create and execute flexible and efficient API queries
 - **eslint**: to follow clean code practices in backend; using airbnb style guide
+- **nodemailer**: to send emails
 
 ### Frontend
 - **axios**: make HTTP requests to external services and APIs
